@@ -1,2 +1,2 @@
-commit=bfefafbe2cc46a3db685548a3bf1bf0609a92a75
-built=2026-12-16 13:00 EST
+commit=f8b5422e82b3fc1f5333e7f435e7ed7b8e1e481d
+built=2026-12-17 13:00 EST
